@@ -2,6 +2,12 @@
 
 Hands-on practice with convolutional neural networks in PyTorch: how images are represented as tensors, how `Conv2d` / `MaxPool2d` layers change tensor shapes, and how a CNN compares with a plain fully-connected network on a real image-classification task.
 
+## Architecture
+
+![CNN Image Classification with PyTorch architecture](docs/architecture.png)
+
+An MLP baseline against a CNN on six Imagenette classes, plus two concept notebooks on how convolutions work.
+
 ## Results
 
 Six-class image classification (65×65 RGB images, 480-image held-out test set):
